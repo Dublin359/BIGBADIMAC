@@ -1,0 +1,523 @@
+.dpf{
+    margin: auto;
+    width: 100%;
+    background-color: #2f2f2f;
+    color: white;
+    text-align: center;
+    height: 40px;
+    position: relative;
+}
+#check-menu{
+    display: none;
+}
+.labels{
+    font-family: sans-serif;
+    font-size: 20px;
+}
+.labels{
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    line-height: 40px;
+    z-index: 2;
+    cursor: pointer;
+}
+.burger-line{
+    width: 35px;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    transition: 0.5s;
+}
+.second2, .third3{
+    top: 18px;
+}
+.four4{
+    top: 28px;
+}
+.main-manu{
+    display: block;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    transform:translateY(100%) ;
+    max-height: 0;
+    font-size: 0;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.btext{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    color: #252525;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.705) ;
+    border-top: 1px solid #252525;
+}
+.btext:hover{
+    background-color: rgba(0, 0, 0, 0.9);
+    color: #FFC600;
+}
+#check-menu:checked ~ .main-manu{
+    max-height: 500px;
+    font-size: 16px;
+}
+#check-menu:checked ~ .first1{
+    display: none;
+}
+#check-menu:checked ~ .four4{
+    display: none;
+}
+#check-menu:checked ~ .second2{
+    transform: rotate(45deg);
+}
+#check-menu:checked ~ .third3{
+    transform: rotate(-45deg);
+}
+.labels img{
+    width: 30px;
+    margin-right: 5px;
+}
+@media (min-width:768px) and (max-width:1023px){    
+    .absolute{
+        display: none;
+    }
+    .nepizza{
+        display: none;
+    }
+    .colorwhite{
+        display: none;
+    }
+    .dpf{
+        display: block ;
+    }
+    .labels img{
+        width: 40px;
+    }
+    .curve{
+        font-size: 32px;
+    }
+    .tekst{
+        font-size: 30px;
+        text-align: center;
+    }
+    .mini{
+        width: 80%;
+    }
+    .buter{
+        display: flex;
+        flex-direction: column;
+        ;
+        align-items: center;
+    }
+    .buter a{
+        margin: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .KLP{
+        margin: 0!important;
+        margin-top: 30px!important;
+    }
+    .bootnostrap{
+        width: 35%!important;
+    }
+    .buter a:hover{
+        width: 100%;
+    }
+    .notpizza{
+        height: 90vh;
+    }
+    .ermwattasigma{
+        display: none;
+    }
+    .blublablabla{
+        height: 200vh;
+        display: flex;
+        flex-direction: column;
+        margin-top: 100px;
+    }
+    .blablablublu{
+        margin-top: 50px;
+    }
+    .blublublabla{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .smolshafka{
+        margin-top: 15px;
+    }
+    .zoro{
+        display: flex;
+        flex-direction: column;
+        margin-left: 0;
+        align-items: center;
+    }
+    .letters img{
+        display: none;
+    }
+    .mriydiv p{
+        text-align: center;
+    }
+    .domonos{
+        text-align: start!important;
+    }
+    .mriydiv{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 50px;
+    }
+    .burrito{
+        width: 80%;
+    }
+    .flipipoo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .greeeeen{
+        width: 75% !important;
+    }
+    .no_imac_here_zone{
+        height: 300vh;
+    }
+    .coal div{
+        width: 95%;
+    }
+    .publo{
+        text-align: center;
+    }
+    .cat{
+        margin-left: 0;
+        width: 100%;
+        padding-left: 0;
+    }
+    .coal{
+        width: 100%;
+        flex-direction: column;
+    }
+    .forgot p{
+        text-align: center;
+    }
+    .PS7{
+        display: none;
+    }
+    .Gru{
+        flex-direction: column;
+        width: 100%;
+    }
+    .Minion324{
+        width: 100%;
+        margin-top: 50px;
+    }
+    .panvlad3{
+        display: none;
+    }
+    .beiner{
+        top: 0;
+        left: 0;
+        width: 90%;
+        height: 140vh;
+        position: static;
+    }
+    .ssalc{
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+        height: 150vh;
+    }
+    .bluee{
+        width: 100%;
+        margin-top: 20px;
+    }
+    .redd{
+        font-size: 26px;
+        width: 100%;
+        text-align: center;
+    }
+    .bif{
+        flex-direction: column;
+        align-items: center;
+    }
+    .dif{
+        margin-top: 30px;
+    }
+    .gif{
+        margin-top: 30px;
+    }
+    .eb{
+        display: flex;
+        flex-direction: column;
+    }
+    .void{
+        height: 200vh;
+    }
+    .dominos{
+        width: 100%;
+        margin-top: 50px;
+    }
+    .wate{
+        margin-top: 20px;
+    }
+    .a30vh{
+        height: 55vh;
+    }
+    .flixy{
+        display: flex;
+        flex-direction: column;
+    }
+    .hv{
+        width:80%;
+        margin-left: 0;
+        flex: 0 0 0;
+    }
+    .vh{
+        width: 70%;
+        margin-top: 100px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .eat{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .pillow{
+        width: 90%;
+        height: 110vh;
+        margin-top: 50px;
+    }
+    .run{
+        width: auto;
+        background-size: cover;
+    }
+    .dublinthedublinthecat{
+        height: 245vh;
+    }
+    .zambia{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 200vh;
+    }
+    .macedonia{
+        width: 90%;
+    }
+    .lopd{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .bolivia{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .libya{
+        width: 90%;
+        margin: 0 0 0 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .congo{
+        width: 100%;
+        height: 100%;
+    }
+    .nunavut{
+        margin: auto;
+    }
+    .sad{
+        margin-top: 20px;
+    }
+    .chile , .guinea{
+        margin-bottom: 30px;
+    }
+    .bigdiv{
+        flex-direction: column;
+        align-items: center;
+    }
+    .smaldiv1{
+        width: 85%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .smaldiv2{
+        width: 85%;
+        order: -53;
+    }
+    .smaldiv8{
+        width: 85%;
+    }
+    .foot{
+        height: auto;
+        background-size: cover;
+    }
+    .ecna{
+        width: 99.5%;
+    }
+    .bigul{
+        margin-left: 0;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 90%;
+        margin: auto!important;
+        margin-top: 5vh!important;
+        
+    }
+    .snew , .smaldiv8{
+        margin-top: 60px;
+    }
+    .blublublabla{
+        width: 95%;
+    }
+    .blublublabla img{
+        width: 280px;
+    }
+    .smolshafka{
+        width: 200px!important;
+    }
+    .blablablublu{
+        margin-left: 0;
+        width: 75%;
+    }
+    .blublablabla{
+        height: 100vh;
+    }
+    .curve{
+        font-size: 45px;
+    }
+    .sad{
+        font-size: 55px;
+    }
+    .zoro{
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 90%;
+        margin: auto;
+        margin-top: 30px;
+    }
+    .letters{
+        margin-bottom: 100px;
+    }
+    .no_imac_here_zone{
+        height: 150vh;
+    }
+    .forgot{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .coal{
+        width: auto;
+    }
+    .coal img{
+        width: 120px;
+    }
+    .minicac img{
+        width: 450px;
+    }
+    .Minion324{
+        width: 450px;
+    }
+    .Gru{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .crepper{
+        width: 450px;
+        height: 530px;
+    }
+    .panvlad3{
+        display: block;
+        height: auto;
+    }
+    .ssalc{
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        height: auto;
+        padding-bottom: 5vh;
+    }
+    .beiner{
+        height: 75vh;
+        padding-top: 5vh;
+        margin-bottom: 5vh;
+    }
+    .watch{
+        font-size: 30px;
+    }
+    .see{
+        font-size: 16px;
+    }
+    .pillow{
+        height: 75vh;
+    }
+    .sleep{
+        padding-top: 7.5vh;
+    }
+    .eat{
+        margin-top: 3.5vh;
+    }
+    .zambia{
+        padding-top: 0;
+        height: 115vh;
+    }
+    .bolivia{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .macedonia{
+        margin-bottom: 75px;
+    }
+    .breadbox{
+        width: 150px;
+    }
+    .Obrian{
+        width: 80%;
+    }
+    .Obrian img{
+        width: 40px;
+    }
+    .gameloft{
+        font-size: 35px;
+    }
+    .snew{
+        font-size: 35px;
+    }
+    .neababagalamaga{
+        font-size: 35px;
+    }
+    .ikaka{
+        justify-content: space-around;
+    }
+    .craft{
+        margin-top: 20px;
+    }
+    .mediumgul{
+        font-size: 20px;
+    }
+    .bigul{
+        width: 100%;
+        padding-bottom: 20px!important;
+    }
+    .dublinthedublinthecat{
+        overflow: hidden;
+    }
+}

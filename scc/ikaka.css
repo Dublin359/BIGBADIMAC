@@ -1,0 +1,84 @@
+@media (min-width:1023px) and (max-width:1440px){
+    .pizza img{
+        width: 108px;
+    }
+    .zoro{
+        flex-wrap: wrap;
+        margin-left: 0;
+    }
+    .burrito{
+        width: 85%;
+    }
+    .no_imac_here_zone{
+        height: 105vh;
+    }
+    .cat{
+        width: 100%;
+    }
+    .Gru{
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .Minion324{
+        margin-top: 5vh;
+    }
+    .ssalc{
+        margin-top: 125px;
+    }
+    .ermwattasigma{
+        display: none;
+    }
+    .PS7{
+        left: 60%;
+        top: 92%;
+    }
+    .run{
+        width: 100%;
+        background-position: center;
+    }
+    .pillow{
+        height: 85vh;
+    }
+    .bluee{
+        width: 100%;
+    }
+    .redd{
+        text-align: center;
+    }
+    .beiner{
+        height: 60vh;
+    }
+    .foot{
+        height: 58vh;
+        background-size: cover;
+    }
+    .blublablabla{
+        height: 95vh;
+    }
+    .letters{
+        margin-top: 101px;
+    }
+    .eb{
+        margin-top: 50px!important;
+    }
+    .sleep{
+        padding-top: 10vh;
+    }
+    .dublinthedublinthecat{
+        height: 120vh;
+    }
+    .zambia{
+        padding-top: 10vh;
+        height: 100vh;
+    }
+    .eat{
+        margin-top: 3vh;
+    }
+    .beiner{
+        height: 65vh;
+    }
+    .foot{
+        height: 63vh;
+    }
+}
