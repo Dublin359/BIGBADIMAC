@@ -986,6 +986,7 @@ p{
     text-decoration: none;
     color: black;
     transition: 0.5s;
+    font-size: 12px;
 }
 .coolgul{
     color: #00c5d2;
